@@ -119,7 +119,7 @@ Substitute the observed values and verify that the total current entering the no
 
 <img width="1080" height="627" alt="what 3" src="https://github.com/user-attachments/assets/43b985be-6482-4b5b-8c8c-2875b3884928" />
 
-<img width="1080" height="627" alt="what 3 - Copy" src="https://github.com/user-attachments/assets/79bd499d-8e9f-4cd8-9140-8db8aa082d3b" />
+<img width="1080" height="645" alt="what 4" src="https://github.com/user-attachments/assets/2bc53d69-0e4c-43df-abbb-003cc2a4785f" />
 
 **Figure 6:** KCL calculation
 
